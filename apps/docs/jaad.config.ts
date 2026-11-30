@@ -8,6 +8,7 @@ const GOOGLE_FONTS =
 
 export default defineJaadConfig({
     title: 'GDRCD',
+    site: 'https://docs.gdrcd.org',
     lang: 'it',
     logo: '/brand/gdrcd-wordmark.png',
 
