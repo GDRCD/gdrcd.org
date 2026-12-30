@@ -14,7 +14,7 @@ Full documentation: https://docs.astro.build
 
 Project documentation is stored under `apps/docs/docs/it`. The canonical
 GDRCD Stack chapter is `apps/docs/docs/it/stack`; keep it in Italian and use
-JAAD's numbered file convention to preserve navigation order. The Stack
+JAAMD's numbered file convention to preserve navigation order. The Stack
 repository README must stay concise and link back to this chapter.
 
 Write concise, task-oriented documentation. Use short explanatory paragraphs

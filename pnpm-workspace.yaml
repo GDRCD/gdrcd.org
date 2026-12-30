@@ -5,6 +5,4 @@ allowBuilds:
     esbuild: true
     workerd: true
 minimumReleaseAgeExclude:
-    - '@jaamd/astro@1.0.2'
-    - '@jaamd/core@1.0.2'
-    - '@jaamd/jaad@1.0.2'
+    - '@jaamd/*'

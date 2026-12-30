@@ -1,9 +1,9 @@
-/* Tema GDRCD per JAAD.
+/* Tema GDRCD per la documentazione.
  *
  * I semi sono gli stessi token della landing (apps/landing/src/styles/global.css):
  * carta calda, inchiostro caldo e un accento terracotta.
  *
- *   landing              ->  jaad
+ *   landing              ->  jaamd
  *   --color-bg           ->  --color-background
  *   --color-surface      ->  --color-surface
  *   --color-ink          ->  --color-foreground-bright
@@ -28,8 +28,8 @@
     --font-serif: var(--font-sans);
     --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
-    --jaad-chrome-width: 80rem;
-    --jaad-sidebar-width: 14rem;
+    --site-chrome-width: 80rem;
+    --site-sidebar-width: 14rem;
 }
 
 html.dark {
