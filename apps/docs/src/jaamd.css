@@ -24,9 +24,9 @@
     --color-info: #4a7a9b;
     --color-success: #4f8a68;
 
-    --font-sans: 'DM Sans', Helvetica, ui-sans-serif, system-ui, sans-serif;
+    --font-sans: var(--font-inter);
     --font-serif: var(--font-sans);
-    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --font-mono: var(--font-merriweather);
 
     --site-chrome-width: 80rem;
     --site-sidebar-width: 14rem;
