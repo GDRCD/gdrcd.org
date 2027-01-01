@@ -9,7 +9,7 @@
         "deploy": "astro build && wrangler deploy"
     },
     "dependencies": {
-        "@jaamd/site": "^3.0.1",
+        "@jaamd/site": "^3.1.0",
         "astro": "^7.4.13"
     },
     "devDependencies": {
